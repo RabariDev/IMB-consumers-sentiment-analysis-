@@ -1,0 +1,1 @@
+In this project IBM Customer centimetre analysis I applied deep learning module which are GRU and LSTM Which predict very well and working on a  real world data set And my LSTM models give me higher accuracy
